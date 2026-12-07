@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYX AI Studio: ИИ-видео на заказ</title>
+<meta name="description" content="ИИ-видео на заказ: реклама, мини-фильмы и клипы. Для бизнеса и для души. Студия из Казахстана, работаем удалённо.">
+<meta name="theme-color" content="#FF3B14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NYX AI Studio">
+<meta property="og:title" content="NYX AI Studio: ИИ-видео на заказ">
+<meta property="og:description" content="ИИ-видео на заказ: реклама, мини-фильмы и клипы. Для бизнеса и для души. Студия из Казахстана, работаем удалённо.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://deivi23.github.io/nyx-portfolio/img/og.jpg">
+<meta property="og:url" content="https://deivi23.github.io/nyx-portfolio/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NYX AI Studio: кадр из ИИ-ролика">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NYX AI Studio: ИИ-видео на заказ">
+<meta name="twitter:description" content="ИИ-видео на заказ: реклама, мини-фильмы и клипы. Студия из Казахстана, работаем удалённо.">
+<meta name="twitter:image" content="https://deivi23.github.io/nyx-portfolio/img/og.jpg">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/nyx_avatar.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#works" data-i18n="skip"></a>
+<div class="cur" id="cur" aria-hidden="true"><i></i><b></b></div>
+
+<header class="top" id="top">
+  <a class="mark" href="#hero" aria-label="NYX AI Studio"><span class="mark-n">NYX</span><span class="mark-s">AI Studio</span></a>
+  <nav class="nav" data-i18n-aria="nav.label" aria-label="">
+    <a href="#works" data-i18n="nav.works"></a>
+    <a href="#services" data-i18n="nav.services"></a>
+    <a href="#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="tools">
+    <span class="clock"><span data-i18n="clock.city"></span> <b id="clock">--:--</b></span>
+    <button type="button" class="mus" id="musicBtn"><i aria-hidden="true"></i><span data-i18n="music.off"></span></button>
+    <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="">
+      <button type="button" data-lang-btn="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 1. HERO: red field, two giant words, a window onto the showreel -->
+<section class="hero" id="hero" data-theme="red">
+  <div class="hero-vid" id="heroVid">
+    <video id="reel" src="videos/showreel.mp4" poster="img/showreel_poster.jpg" muted loop playsinline autoplay preload="metadata" data-i18n-aria="hero.reel.label" aria-label=""></video>
+    <span class="tagai" data-i18n="tag.ai"></span>
+    <button type="button" class="snd" id="snd" data-cur="" aria-pressed="false"><i></i><span data-i18n="hero.sound.on"></span></button>
+    <div class="vscrim"></div>
+  </div>
+
+  <div class="hero-in" id="heroIn">
+    <h1 class="sr" data-i18n="hero.title"></h1>
+    <div class="hrow" id="rowA">
+      <div class="hword" aria-hidden="true"><span class="ln" data-fit="a"><span class="in split" data-i18n="hero.a"></span></span></div>
+      <div class="hside">
+        <p class="lead" data-i18n="hero.lead"></p>
+        <a class="pill" id="heroCta" href="#contact" data-order data-cur="TG" data-mag><span data-i18n="hero.cta"></span></a>
+        <p class="mono dim" data-i18n="hero.region"></p>
+      </div>
+    </div>
+
+    <div class="rec mono" id="recRow" aria-hidden="true">
+      <span><i class="dot"></i>REC <b id="tc">00:00:00:00</b></span>
+      <span class="rec-mid"><span data-i18n="hero.rec"></span> / <b id="tcEnd">00:00:40:00</b></span>
+      <span class="rec-r"><span data-i18n="hero.scroll"></span> &darr;</span>
+    </div>
+
+    <div class="hstrip" id="hStrip"></div>
+
+    <div class="hrow hb" id="rowB">
+      <div class="hword d-only" aria-hidden="true"><span class="ln" data-fit="b"><span class="in split" data-i18n-join="hero.b1 hero.b2"></span></span></div>
+      <div class="hword m-only" aria-hidden="true">
+        <span class="ln" data-fit="b1"><span class="in split" data-i18n="hero.b1"></span></span>
+        <span class="ln" data-fit="b2"><span class="in split" data-i18n="hero.b2"></span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WORKS: the film strip -->
+<section class="works" id="works" data-theme="ink">
+  <div class="film" id="film">
+    <div class="hud mono" aria-hidden="true">
+      <span><span data-i18n="works.count"></span> <b id="hudN">01</b> / 06</span>
+      <span class="hud-bar"><i id="hudBar"></i></span>
+    </div>
+    <div class="track" id="track">
+      <div class="leader">
+        <h2 class="leader-t"><span data-i18n="works.title"></span></h2>
+        <p class="leader-p" data-i18n="works.intro"></p>
+      </div>
+      <!-- frames are rendered by main.js from works.js -->
+      <div class="endcard" id="endcard">
+        <p class="end-t" data-i18n="works.next"></p>
+        <p class="end-p" data-i18n="contact.text"></p>
+        <a class="pill" href="#contact" data-order data-cur="TG" data-mag><span data-i18n="works.next.cta"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. LEADER COUNTDOWN (services, scroll-driven) + CLAPPERBOARD -->
+<section class="cd" id="cd" data-theme="red" aria-labelledby="cdT">
+  <h2 class="sr" id="cdT" data-i18n="cd.label"></h2>
+  <div class="cd-in">
+    <div class="cd-target" aria-hidden="true">
+      <div class="cd-ring"></div><div class="cd-wipe" id="cdWipe"></div>
+      <div class="cd-num" id="cdNum">3</div>
+    </div>
+    <ol class="cd-list">
+      <li class="cd-i" data-i18n="svc.ads.title"></li>
+      <li class="cd-i" data-i18n="svc.films.title"></li>
+      <li class="cd-i" data-i18n="svc.gifts.title"></li>
+    </ol>
+  </div>
+  <div class="cd-flash" id="cdFlash" aria-hidden="true"></div>
+</section>
+
+<section class="svc" id="services" data-theme="paper">
+  <div class="slate wrap" id="slate">
+    <div class="stick" id="stick" aria-hidden="true"></div>
+    <div class="slate-body">
+      <div class="s-head">
+        <div><span class="mono" data-i18n="slate.prod"></span><b data-i18n="slate.prod.v"></b></div>
+        <div><span class="mono" data-i18n="slate.fmt"></span><b data-i18n="slate.fmt.v"></b></div>
+        <div><span class="mono" data-i18n="slate.where"></span><b data-i18n="slate.where.v"></b></div>
+      </div>
+      <div class="s-main">
+        <div class="s-svc">
+          <h2 class="s-h" data-i18n="svc.title"></h2>
+          <div class="svc-i"><h3 data-i18n="svc.ads.title"></h3><p data-i18n="svc.ads.text"></p></div>
+          <div class="svc-i"><h3 data-i18n="svc.films.title"></h3><p data-i18n="svc.films.text"></p></div>
+          <div class="svc-i"><h3 data-i18n="svc.gifts.title"></h3><p data-i18n="svc.gifts.text"></p></div>
+        </div>
+        <div class="s-proc">
+          <h2 class="s-h" data-i18n="proc.title"></h2>
+          <ol class="steps">
+            <li><span class="n">1</span><div><h3 data-i18n="proc.1.title"></h3><p data-i18n="proc.1.text"></p></div></li>
+            <li><span class="n">2</span><div><h3 data-i18n="proc.2.title"></h3><p data-i18n="proc.2.text"></p></div></li>
+            <li><span class="n">3</span><div><h3 data-i18n="proc.3.title"></h3><p data-i18n="proc.3.text"></p></div></li>
+            <li><span class="n">4</span><div><h3 data-i18n="proc.4.title"></h3><p data-i18n="proc.4.text"></p></div></li>
+          </ol>
+        </div>
+      </div>
+      <div class="s-foot">
+        <div class="s-time"><b data-i18n="svc.time.n"></b><span data-i18n="svc.time.u"></span></div>
+        <p class="s-note mono" data-i18n="svc.note"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CONTACT + FOOTER -->
+<section class="contact" id="contact" data-theme="indigo">
+  <h2 class="sr" data-i18n="contact.title"></h2>
+  <div class="c-words" aria-hidden="true">
+    <span class="ln" data-fit="c1"><span class="in" data-i18n="contact.l1"></span></span>
+    <span class="ln" data-fit="c2"><span class="in" data-i18n="contact.l2"></span></span>
+  </div>
+  <div class="c-row">
+    <p class="c-text" data-i18n="contact.text"></p>
+    <div class="c-links">
+      <a class="chn chn-main" id="tgLink" href="#" target="_blank" rel="noopener" data-cur="TG" hidden>
+        <span class="mono" data-i18n="contact.tg.l"></span><b id="tgName">@Davey235</b>
+      </a>
+      <a class="chn" href="https://www.instagram.com/nyx.aivideo/" target="_blank" rel="noopener" data-cur="IG">
+        <span class="mono" data-i18n="contact.ig.l"></span><b>@nyx.aivideo</b>
+      </a>
+    </div>
+    <a class="disc" id="orderBtn" href="https://www.instagram.com/nyx.aivideo/" target="_blank" rel="noopener" data-cur="TG" data-mag><span id="orderTxt" data-i18n="contact.cta"></span></a>
+  </div>
+  <footer class="foot mono">
+    <img class="stamp" src="img/nyx_avatar.png" data-i18n-alt="alt.logo" alt="NYX AI Studio" width="64" height="64">
+    <span data-i18n="foot.ai"></span>
+    <span>&copy; <span data-i18n="foot.rights"></span> 2026</span>
+    <a href="#hero" data-i18n="foot.top"></a>
+  </footer>
+</section>
+</main>
+
+
+<!-- Player with sound -->
+<div class="pl" id="pl" role="dialog" aria-modal="true" aria-labelledby="plTitle" hidden>
+  <div class="pl-top">
+    <div class="pl-head">
+      <h2 id="plTitle"></h2>
+      <p class="pl-tags mono"><span data-i18n="tag.ai"></span><span id="plFict" data-i18n="tag.fictional"></span><span id="plFull" data-i18n="tag.full" hidden></span></p>
+    </div>
+    <button type="button" class="pl-close" id="plClose" data-cur="" data-i18n-aria="pl.close" aria-label=""><i></i></button>
+  </div>
+  <div class="pl-stage" id="plStage"><video id="plVideo" playsinline preload="metadata"></video></div>
+  <div class="pl-bar">
+    <button type="button" class="pl-btn" id="plPlay" data-cur=""><span data-i18n="pl.pause"></span></button>
+    <div class="pl-prog">
+      <input type="range" id="plRange" min="0" max="1000" value="0" step="1" data-i18n-aria="pl.progress" aria-label="">
+      <span class="pl-time mono" id="plTime">0:00 / 0:00</span>
+    </div>
+    <button type="button" class="pl-btn" id="plMute" data-cur=""><span data-i18n="pl.mute"></span></button>
+    <a class="pl-btn pl-ig" id="plIg" href="#" target="_blank" rel="noopener" data-cur="IG"><span data-i18n="link.ig"></span></a>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/works.js"></script>
+<script src="lib/gsap.min.js"></script>
+<script src="lib/ScrollTrigger.min.js"></script>
+<script src="lib/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
