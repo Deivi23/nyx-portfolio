@@ -321,7 +321,7 @@ html.pl-open{overflow:hidden}
   .cd-num{font-size:min(36vw,26svh)}
   .cd-i{font-size:clamp(36px,12.5vw,60px)}
   .chn b{font-size:34px}
-  .chn-main b{font-size:44px}
+  .chn-main b{font-size:min(44px,9.8vw)}
   .top.t-paper{background:linear-gradient(var(--ink) 55%,rgba(11,11,11,0))}
   .d-only{display:none}
   .m-only{display:block}
